@@ -1,0 +1,145 @@
+[
+  {
+    "id":"finance","repo":"ai-financial-reporting","theme":"finance",
+    "links":[
+      {"url":"https://guernot.github.io/ai-financial-reporting/","en":"FP&A dashboard","fr":"Dashboard FP&A"},
+      {"url":"https://guernot.github.io/ai-financial-reporting/crm.html","en":"CRM forecast","fr":"Prévisions CRM"},
+      {"url":"https://guernot.github.io/ai-financial-reporting/planning.html","en":"Revenue planning","fr":"Planification des revenus"},
+      {"url":"https://guernot.github.io/ai-financial-reporting/copilot.html","en":"Forecast copilot","fr":"Copilote forecast"}
+    ],
+    "en":{
+      "title":"AI Financial Reporting & Revenue Operations","domain":"FP&A · Forecasting",
+      "summary":"A connected set of interactive workspaces for budget vs actual, P&L variance bridges, CRM forecast, renewals and point-in-time revenue planning.",
+      "metrics":[["378","fictional FP&A records"],["22","CRM snapshots"],["10","forecast versions"]],
+      "stack":"Python · JavaScript · CSV / Excel · Statistical forecasting",
+      "challenge":"Turn monthly financial inputs and changing sales opportunities into a traceable management review and full-year outlook.",
+      "delivery":"Deterministic financial reporting, materiality rules and exports; four open CRM stages plus won/lost; exact-cent planning schedules and forecast movement bridges; regularised logistic forecast model compared with CRM probabilities and a historical baseline through walk-forward evaluation.",
+      "limits":"Public demos run on synthetic data without live ERP/CRM integration. Bookings and recognised revenue are separate; planning is a simulation, not a ledger. Optional AI review is local, consent-gated and validated with mocked API responses."
+    },
+    "fr":{
+      "title":"AI Financial Reporting & Revenue Operations","domain":"FP&A · Forecasting",
+      "summary":"Des espaces interactifs pour le budget vs réalisé, les ponts d’écarts P&L, les prévisions CRM, les renouvellements et la planification des revenus.",
+      "metrics":[["378","lignes FP&A fictives"],["22","instantanés CRM"],["10","versions de forecast"]],
+      "stack":"Python · JavaScript · CSV / Excel · Prévision statistique",
+      "challenge":"Transformer les données financières mensuelles et l’évolution des opportunités en une revue de gestion traçable et une projection annuelle.",
+      "delivery":"Reporting déterministe, règles de matérialité et exports ; quatre étapes CRM ouvertes puis gagné/perdu ; échéanciers au centime et ponts de forecast ; modèle logistique régularisé comparé aux probabilités CRM et à un taux historique par validation temporelle.",
+      "limits":"Données fictives, sans connexion réelle ERP/CRM. Les bookings sont distincts du revenu reconnu ; la planification est une simulation, pas un grand livre. Revue IA locale optionnelle, avec consentement et tests sur API simulée."
+    }
+  },
+  {
+    "id":"commercial","repo":"commercial-performance-intelligence","theme":"commercial",
+    "links":[
+      {"url":"https://guernot.github.io/commercial-performance-intelligence/","en":"Commercial dashboard","fr":"Dashboard commercial"},
+      {"url":"https://github.com/Guernot/commercial-performance-intelligence/tree/main/powerbi","en":"Power BI guide","fr":"Guide Power BI"}
+    ],
+    "en":{
+      "title":"Commercial Performance Intelligence","domain":"Commercial excellence · BI",
+      "summary":"A commercial scorecard with operating plan and prior-year comparisons, forecast coverage, account whitespace and transparent sales incentives.",
+      "metrics":[["2,047","booking lines"],["312","open opportunities"],["96","fictional accounts"]],
+      "stack":"Python · SQLite · SQL · JavaScript · Power BI / DAX reference",
+      "challenge":"Unify commercial KPIs across customers, products, territories and sellers without double-counting data or confusing forecasts with actuals.",
+      "delivery":"SQL star schema, curated views and JavaScript dashboard. Independent SQL/JavaScript reconciliation; reproducible CSV extracts and DAX model-building guide. Illustrative quarterly incentives separate earned and projected payouts.",
+      "limits":"Fictional bookings and incentives. A native PBIX or Power BI Service report is not included; DAX has not been run in Power BI Desktop. Whitespace is a review signal, not a predicted sale."
+    },
+    "fr":{
+      "title":"Commercial Performance Intelligence","domain":"Excellence commerciale · BI",
+      "summary":"Un tableau de bord commercial comparant operating plan et année précédente, couverture du forecast, potentiel par compte à investiguer et incentives.",
+      "metrics":[["2 047","lignes de bookings"],["312","opportunités ouvertes"],["96","comptes fictifs"]],
+      "stack":"Python · SQLite · SQL · JavaScript · Référence Power BI / DAX",
+      "challenge":"Unifier les KPI par client, produit, territoire et commercial sans double comptage ni confusion entre prévision et réalisé.",
+      "delivery":"Modèle en étoile SQL, vues de reporting et dashboard JavaScript. Réconciliation indépendante SQL/JavaScript, exports CSV reproductibles et guide de reconstruction DAX. Simulation d’incentives séparant acquis et projeté.",
+      "limits":"Bookings et rémunérations fictifs. Aucun fichier PBIX natif ni rapport Power BI Service ; les mesures DAX n’ont pas été exécutées dans Power BI Desktop. Le whitespace est un signal à examiner, pas une prévision de vente."
+    }
+  },
+  {
+    "id":"crm","repo":"crm-data-quality-automation","theme":"crm",
+    "links":[{"url":"https://guernot.github.io/crm-data-quality-automation/","en":"CRM quality workspace","fr":"Espace qualité CRM"}],
+    "en":{
+      "title":"CRM Data Quality & Workflow Automation","domain":"CRM governance · Automation",
+      "summary":"A reproducible exception-management workflow covering CRM quality, owner routing, prioritised remediation and approval-based local corrections.",
+      "metrics":[["636","auditable records"],["16","validation rules"],["228","demo findings"]],
+      "stack":"JavaScript · Node.js · Local REST API · n8n templates",
+      "challenge":"Identify pipeline hygiene issues early and route each exception to an accountable owner without uncontrolled writebacks.",
+      "delivery":"Six-stage policy, deterministic quality engine, severity-based queue, deduplicated pipeline exposure, dry-run owner digests, local REST API and two inactive n8n templates. The seeded example identifies 228 findings across 193 records; 24 automated tests cover rules and safeguards.",
+      "limits":"No live Salesforce or HubSpot deployment, notifications, automatic merge or real CRM updates. n8n runtime testing remains a deployment step; only the embedded nodes are tested locally."
+    },
+    "fr":{
+      "title":"CRM Data Quality & Workflow Automation","domain":"Gouvernance CRM · Automatisation",
+      "summary":"Un workflow reproductible de gestion des exceptions CRM : contrôles qualité, attribution des actions, priorisation et corrections locales sur approbation.",
+      "metrics":[["636","enregistrements auditables"],["16","règles de contrôle"],["228","anomalies de démo"]],
+      "stack":"JavaScript · Node.js · API REST locale · Modèles n8n",
+      "challenge":"Détecter les problèmes de qualité du pipeline et attribuer chaque exception à un responsable sans écriture incontrôlée.",
+      "delivery":"Politique en six étapes, moteur déterministe, file par sévérité, exposition dédupliquée, récapitulatifs simulés, API REST locale et deux modèles n8n inactifs. L’exemple identifie 228 anomalies sur 193 enregistrements ; 24 tests automatisés couvrent les règles et garde-fous.",
+      "limits":"Aucun déploiement Salesforce ou HubSpot réel, notification, fusion automatique ou modification réelle du CRM. Les tests dans n8n restent à faire ; le code des nœuds est testé localement."
+    }
+  },
+  {
+    "id":"bi","repo":"ai-business-intelligence-agent","theme":"bi",
+    "links":[{"url":"https://guernot.github.io/ai-business-intelligence-agent/","en":"Ask the BI agent","fr":"Interroger l’agent BI"}],
+    "en":{
+      "title":"AI Business Intelligence Agent","domain":"Analytics · Natural language",
+      "summary":"Ask bounded business questions in English or French and inspect the KPI, evidence, query plan and source rows behind the answer.",
+      "metrics":[["8","analysis intents"],["1,575","SQL/browser parity cases"],["24","automated tests"]],
+      "stack":"Node.js · SQLite · Parameterised SQL · Optional LLM tool calling",
+      "challenge":"Make analytics accessible to business teams while keeping numerical facts reproducible, query scopes explicit and database access read-only.",
+      "delivery":"Bilingual deterministic parser, fixed parameterised SQL catalogue on the local server, independent browser aggregation and evidence-linked summaries. Optional typed LLM planner selects a query plan without generating SQL or financial facts.",
+      "limits":"Public demo does not execute SQL or call an LLM. Supported questions are bounded; live model access has not been tested with a real key. No production authentication or real CRM/ERP integration."
+    },
+    "fr":{
+      "title":"AI Business Intelligence Agent","domain":"Analytics · Langage naturel",
+      "summary":"Poser des questions métier en français ou en anglais dans un périmètre défini, puis examiner les KPI, preuves, plans de requête et lignes sources.",
+      "metrics":[["8","types d’analyse"],["1 575","cas de parité SQL/web"],["24","tests automatisés"]],
+      "stack":"Node.js · SQLite · SQL paramétré · Appels d’outils LLM optionnels",
+      "challenge":"Rendre l’analyse accessible aux équipes métier tout en garantissant des calculs reproductibles, un périmètre explicite et un accès en lecture seule.",
+      "delivery":"Parseur bilingue déterministe, catalogue fixe de requêtes SQL paramétrées sur serveur local, agrégation indépendante dans le navigateur et synthèses traçables. Un planificateur LLM typé optionnel sélectionne les requêtes sans générer de SQL ni de faits financiers.",
+      "limits":"La démo publique n’exécute pas SQL et ne contacte pas de LLM. Les questions sont limitées ; aucun test avec une clé API réelle. Aucun mécanisme d’authentification de production ni intégration CRM/ERP réelle."
+    }
+  },
+  {
+    "id":"market","repo":"ai-market-intelligence","theme":"market",
+    "links":[{"url":"https://guernot.github.io/ai-market-intelligence/","en":"Market monitoring workspace","fr":"Espace veille stratégique"}],
+    "en":{
+      "title":"AI Market Intelligence & Strategic Monitoring","domain":"Strategy · Opportunity intelligence",
+      "summary":"An Africa–Europe analyst workspace for source triangulation, confidence-adjusted opportunity scoring and evidence-linked executive briefs.",
+      "metrics":[["14","fictional opportunities"],["41","fictional evidence records"],["8","markets"]],
+      "stack":"JavaScript · Evidence provenance · Configurable scoring · Optional AI review",
+      "challenge":"Rank opportunities transparently without treating repeated claims, expired signals or contradictory evidence as independently confirmed information.",
+      "delivery":"Capture and evidence registers, common-source grouping, stale and contradictory source flags, confidence adjustment, decision gate and briefs with evidence references. The project documents 26 automated tests and 80 weight scenarios.",
+      "limits":"No live research feed or scraping. Real portal links are a separate manual research directory. Ratings are analyst inputs, not market forecasts; AI draft review is optional and tested with mock transport."
+    },
+    "fr":{
+      "title":"AI Market Intelligence & Strategic Monitoring","domain":"Stratégie · Veille d’opportunités",
+      "summary":"Un espace analyste Afrique–Europe pour trianguler les sources, prioriser les opportunités selon leur confiance et élaborer des notes exécutives traçables.",
+      "metrics":[["14","opportunités fictives"],["41","éléments de preuve fictifs"],["8","marchés"]],
+      "stack":"JavaScript · Traçabilité des preuves · Scoring configurable · Revue IA optionnelle",
+      "challenge":"Prioriser de manière transparente sans assimiler les répétitions d’une même source, signaux expirés ou contradictions à des confirmations indépendantes.",
+      "delivery":"Registres de veille et de preuves, regroupement par origine, signaux obsolètes ou contradictoires, ajustement de confiance, décision analyste et briefs avec références. Le dépôt documente 26 tests automatisés et 80 scénarios de pondération.",
+      "limits":"Pas de veille en direct ni de scraping. Les liens vers les portails réels forment un annuaire distinct pour la recherche manuelle. Scoring indicatif, pas une prévision de marché ; revue IA optionnelle testée avec transport simulé."
+    }
+  },
+  {
+    "id":"oblidia","repo":"oblidia-showcase","theme":"privacy-project",
+    "links":[
+      {"url":"https://github.com/Guernot/oblidia-showcase/blob/main/examples/synthetic-audit-report.md","en":"Illustrative report","fr":"Rapport illustratif"},
+      {"url":"https://www.oblidia.fr","en":"Oblidia website","fr":"Site Oblidia"}
+    ],
+    "en":{
+      "title":"Oblidia — Technical privacy auditing","domain":"RegTech · Evidence-based reporting",
+      "summary":"An independent product in active development, focused on browser-based observation of consent choices, cookies and tracking, and evidence-led technical review.",
+      "metrics":[],"flow":["Observe","Organise evidence","Report","Human review"],
+      "stack":"Python · Playwright · Structured technical evidence",
+      "challenge":"Make website behaviour around consent choices understandable and reviewable, beyond checking whether a consent banner is visible.",
+      "delivery":"The public showcase provides a conceptual workflow, fictional observations and an illustrative evidence-linked report separating observations, open questions and assessment support.",
+      "limits":"This is a presentation, not the executable engine. All showcase records are fictional, not collected from a website or generated by the engine. No proprietary logic, customer data, production source or compliance certification."
+    },
+    "fr":{
+      "title":"Oblidia — Audit technique de confidentialité","domain":"RegTech · Rapports fondés sur les preuves",
+      "summary":"Un produit indépendant en développement, centré sur l’observation des comportements web liés au consentement, aux cookies et au tracking, et sur la revue technique traçable.",
+      "metrics":[],"flow":["Observer","Structurer les preuves","Restituer","Revue humaine"],
+      "stack":"Python · Playwright · Preuves techniques structurées",
+      "challenge":"Rendre le comportement des sites autour des choix de consentement compréhensible et vérifiable au-delà de la présence d’un bandeau.",
+      "delivery":"La vitrine publique présente un workflow conceptuel, des observations fictives et un rapport illustratif distinguant observations, questions ouvertes et aide à l’évaluation.",
+      "limits":"Présentation uniquement, pas le moteur exécutable. Les exemples fictifs ne sont ni collectés sur un site ni générés par le moteur. Aucun code de production, aucune logique propriétaire, donnée client ou certification de conformité."
+    }
+  }
+]
