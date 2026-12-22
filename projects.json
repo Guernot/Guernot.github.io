@@ -9,7 +9,7 @@
     ],
     "en":{
       "title":"AI Financial Reporting & Revenue Operations","domain":"FP&A · Forecasting",
-      "summary":"A connected set of interactive workspaces for budget vs actual, P&L variance bridges, CRM forecast, renewals and point-in-time revenue planning.",
+      "summary":"A suite of interactive workspaces for budget vs actual, P&L variance bridges, CRM forecast, renewals and point-in-time revenue planning.",
       "metrics":[["378","fictional FP&A records"],["22","CRM snapshots"],["10","forecast versions"]],
       "stack":"Python · JavaScript · CSV / Excel · Statistical forecasting",
       "challenge":"Turn monthly financial inputs and changing sales opportunities into a traceable management review and full-year outlook.",
