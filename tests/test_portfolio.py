@@ -33,7 +33,7 @@ class TestPortfolio(unittest.TestCase):
                 for l in p['links']: self.assertIn(l['url'],d.hrefs)
             for h in d.hrefs:
                 if h.startswith('#'): self.assertIn(h[1:],d.ids)
-                elif not h.startswith('https://'): self.assertTrue((ROOT/h).exists(),h)
+                elif not h.startswith('https://'): self.assertTrue((ROOT/h.split("?",1)[0]).exists(),h)
     def test_no_network_scripts_or_forms(self):
         for n in ['index.html','fr.html']:
             d=Doc((ROOT/n).read_text())

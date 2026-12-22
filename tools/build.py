@@ -3,9 +3,11 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlparse
 import json
+import hashlib
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'projects.json').read_text())
+STYLE_VERSION=hashlib.sha256((ROOT/'styles.css').read_bytes()).hexdigest()[:12]
 GITHUB='https://github.com/Guernot/'
 PAGES='https://guernot.github.io/'
 LINKEDIN='https://www.linkedin.com/in/guernot-exantus-02285390/'
@@ -86,7 +88,7 @@ def render(lang):
 <title>Guernot Exantus | {e(c['footer'].split(' · ')[1])}</title>
 <meta name="description" content="{e(c['intro'])}"><meta name="color-scheme" content="light">
 <link rel="alternate" hreflang="en" href="{PAGES}"><link rel="alternate" hreflang="fr" href="{PAGES}fr.html">
-<link rel="stylesheet" href="styles.css"></head>
+<link rel="stylesheet" href="styles.css?v={STYLE_VERSION}"></head>
 <body><a class="skip" href="#main">{e(c['skip'])}</a><header class="header"><nav class="shell nav" aria-label="{e(c['navlabel'])}">
 <a class="brand" href="#main"><span class="monogram" aria-hidden="true">GE</span><span>Guernot Exantus</span></a>
 <div class="navlinks">{link('#projects',c['nav'])}{link('#about',c['about'])}{link('#contact',c['contact'])}{link(c['switch'],c['lang'],'language')}</div></nav></header>
